@@ -1,4 +1,4 @@
-# ### Instrucciones para instalar BD para el proyecto:
+#Instrucciones para instalar BD para el proyecto:
 
 El modelo de base de datos hasta el momento es el siguiente:
 
